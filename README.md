@@ -5,8 +5,8 @@ Este repositorio contiene un proyecto desarrollado en **Power BI**, orientado al
 
 Incluye:
 - Archivo **.pbix** listo para explorar.  
-- Ejemplos de **medidas DAX**.  
-- Capturas del dashboard principal.  
+- Documento con **medidas DAX** utilizadas.  
+- PDF con los prints del dashboard.  
 
 ---
 
@@ -19,14 +19,17 @@ Demostrar habilidades en:
 ---
 
 ## 📂 Contenido
-- `Dashboard_Ciberseguridad.pbix` → Análisis de alertas y métricas KPI/KRI.  
-- Carpeta `/img` → Capturas de pantalla del dashboard.  
+- `Dashboard_Ciberseguridad.pbix` → Archivo del dashboard.  
+- `dax_measures/medidas.md` → Documento con las medidas DAX usadas.  
+- `Prints Panel.pdf` → PDF con capturas del dashboard.  
 
 ---
 
-## 📊 Capturas de pantalla
-![Dashboard Principal](img/dashboard1.png)  
-![Detalle KPI](img/dashboard2.png)  
+## 📊 Captura del dashboard
+
+Puedes revisar los prints del panel en el siguiente archivo PDF:
+
+[📄 Ver PDF con los prints del panel](Prints%20Panel.pdf)
 
 ---
 
